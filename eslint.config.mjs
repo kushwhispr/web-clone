@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Reference material captured during site inspection, not app source.
+    "docs/**",
   ]),
 ]);
 

@@ -1,0 +1,275 @@
+{
+  "announcementText": "COBRA GOLF\nPUMA GOLF\n\nFree Shipping Over $100",
+  "announcementStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "25.6px",
+    "letterSpacing": "normal",
+    "color": "rgb(35, 31, 32)",
+    "textTransform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "38px",
+    "borderBottom": "0px none rgb(35, 31, 32)",
+    "boxShadow": "none",
+    "position": "relative",
+    "top": "0px",
+    "zIndex": "auto",
+    "display": "block",
+    "justifyContent": "normal",
+    "alignItems": "normal",
+    "gap": "normal"
+  },
+  "headerStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "25.6px",
+    "letterSpacing": "normal",
+    "color": "rgb(35, 31, 32)",
+    "textTransform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "54px",
+    "borderBottom": "0px none rgb(35, 31, 32)",
+    "boxShadow": "none",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "display": "block",
+    "justifyContent": "normal",
+    "alignItems": "normal",
+    "gap": "normal"
+  },
+  "logoOuterHTML": null,
+  "navLinks": [
+    {
+      "text": "Clubs",
+      "href": "/collections/golf-clubs"
+    },
+    {
+      "text": "CLUBS",
+      "href": "/collections/golf-clubs"
+    },
+    {
+      "text": "Featured",
+      "href": null
+    },
+    {
+      "text": "OPTM",
+      "href": "/pages/optm"
+    },
+    {
+      "text": "3DP Irons",
+      "href": "/pages/3dp-irons"
+    },
+    {
+      "text": "KING Irons",
+      "href": "/pages/king-irons"
+    },
+    {
+      "text": "Iron Selector Tool",
+      "href": "/pages/club-recommender-irons"
+    },
+    {
+      "text": "Driver Selector Tool",
+      "href": "/pages/club-recommender-drivers"
+    },
+    {
+      "text": "Trade-In Program",
+      "href": "/pages/trade-in"
+    },
+    {
+      "text": "Arccos Air Offer",
+      "href": "/pages/arccos"
+    },
+    {
+      "text": "Drivers",
+      "href": "/collections/golf-clubs-drivers"
+    },
+    {
+      "text": "OPTM",
+      "href": "/collections/optm-drivers"
+    },
+    {
+      "text": "KING TEC Mini",
+      "href": "/products/king-tec-mini-driver"
+    },
+    {
+      "text": "DS-ADAPT",
+      "href": "/collections/ds-adapt-drivers"
+    },
+    {
+      "text": "Limited Edition",
+      "href": "/collections/golf-clubs-limited-edition"
+    }
+  ],
+  "navStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "25.6px",
+    "letterSpacing": "normal",
+    "color": "rgb(35, 31, 32)",
+    "textTransform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "28px",
+    "borderBottom": "0px none rgb(35, 31, 32)",
+    "boxShadow": "none",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "display": "block",
+    "justifyContent": "normal",
+    "alignItems": "normal",
+    "gap": "normal"
+  },
+  "navLinkStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "26.7429px",
+    "letterSpacing": "normal",
+    "color": "rgb(35, 31, 32)",
+    "textTransform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "8px 10px",
+    "margin": "-8px -10px",
+    "height": "44px",
+    "borderBottom": "0px none rgb(35, 31, 32)",
+    "boxShadow": "none",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "display": "flex",
+    "justifyContent": "normal",
+    "alignItems": "center",
+    "gap": "normal"
+  },
+  "utilityIcons": [
+    {
+      "tag": "BUTTON",
+      "aria": "Account",
+      "cls": "account-button header-actions__action"
+    },
+    {
+      "tag": "A",
+      "aria": null,
+      "cls": "account-actions__link button"
+    },
+    {
+      "tag": "A",
+      "aria": null,
+      "cls": "account-actions__link button-secondary"
+    },
+    {
+      "tag": "A",
+      "aria": null,
+      "cls": "account-actions__link button-secondary"
+    },
+    {
+      "tag": "BUTTON",
+      "aria": "Account",
+      "cls": "account-button header-actions__action"
+    },
+    {
+      "tag": "BUTTON",
+      "aria": "Close dialog",
+      "cls": "button button-unstyled close-button account-drawer__close-button"
+    },
+    {
+      "tag": "A",
+      "aria": null,
+      "cls": "account-actions__link button"
+    },
+    {
+      "tag": "A",
+      "aria": null,
+      "cls": "account-actions__link button-secondary"
+    },
+    {
+      "tag": "A",
+      "aria": null,
+      "cls": "account-actions__link button-secondary"
+    },
+    {
+      "tag": "BUTTON",
+      "aria": "Cart",
+      "cls": "button header-actions__action button-unstyled"
+    }
+  ],
+  "footerText": "SUPPORT\nContact Us\nTrack Your Order\nReturns\nTrade-In\nHelp Center\nWarranty & Repairs\nTOOLS\nFind a Fitter\nAdjustability Guide\nProduct Registration\nGolf Team Program\nDriver Selector Tool\nIrons Selector Tool\n3DP Irons Combo Set Guide\nKING Irons Combo Set Guide\nArccos Offer\nCustom Parts Catalog\nABOUT\nGO CHASE MORE\nHistory\nCareers\nLEGAL\nTerms & Conditions\nPrivacy Policy\nDo not sell or share my personal information\nSupply Chains\nAlabama Sales Tax\nCookie Settings\n\nJOIN OUR LIST\n\nEmail\n+\nChange Region\nAustralia\nCanada\nEurope\nJapan\nKorea\nUnited States",
+  "footerStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "25.6px",
+    "letterSpacing": "normal",
+    "color": "rgb(35, 31, 32)",
+    "textTransform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "512.703px",
+    "borderBottom": "0px none rgb(35, 31, 32)",
+    "boxShadow": "none",
+    "position": "relative",
+    "top": "0px",
+    "zIndex": "auto",
+    "display": "block",
+    "justifyContent": "normal",
+    "alignItems": "normal",
+    "gap": "normal"
+  },
+  "footerHeadingStyles": null,
+  "footerLinkStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "25.6px",
+    "letterSpacing": "normal",
+    "color": "rgb(255, 255, 255)",
+    "textTransform": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "auto",
+    "borderBottom": "0px none rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "display": "inline",
+    "justifyContent": "normal",
+    "alignItems": "normal",
+    "gap": "normal"
+  },
+  "cookieBannerOuterHTMLStart": "<div class=\"cc-banner cc-banner--visible\" id=\"cc-banner\" aria-live=\"polite\" role=\"region\" aria-label=\"Cookie consent\">\n  <div class=\"cc-banner__content\">\n    <p><b>COOKIE NOTICE:</b> This site uses cookies and other technologies, some of which are provided by third parties, to personalize your experience, perform marketing, and collect analytics. Click on \"Manage Cookies\" to learn more or opt out of non-essential cookies. By using this site or clicking \"Manage Cookies\" or \"OK\" you acknowledge and agree to our <a href=\"/pages/privacy-policy\">Privacy Policy</a> and <a href=\"/pages/terms\">Terms &amp; Conditions</a>.</p>\n  </div>\n  <div class=\"cc-banner__actions\">\n    <button class=\"cc-btn cc-btn--secondary\" id=\"cc-manage\">Manage Cookies</button>\n    <button class=\"cc-btn cc-btn--accept\" id=\"cc-accept\" data-cc-action=\"accept-all\">OK</button>\n  </div>\n</div>",
+  "bodyStyles": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "fontFamily": "\"Golos Text\", sans-serif",
+    "lineHeight": "25.6px",
+    "letterSpacing": "normal",
+    "color": "rgb(35, 31, 32)",
+    "textTransform": "none",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "padding": "0px",
+    "margin": "0px",
+    "height": "1479.7px",
+    "borderBottom": "0px none rgb(35, 31, 32)",
+    "boxShadow": "none",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "display": "flex",
+    "justifyContent": "normal",
+    "alignItems": "normal",
+    "gap": "normal"
+  }
+}

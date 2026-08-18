@@ -1,0 +1,20 @@
+<svg viewBox="0 0 880 880" version="1.1" xmlns="http://www.w3.org/2000/svg" data-sanitized-data-name="Layer 1" data-name="Layer 1" id="Layer_1">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #a7a9ac;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <circle r="202.8" cy="237.2" cx="440" class="cls-1"></circle>
+  <circle r="202.8" cy="642.8" cx="440" class="cls-1"></circle>
+  <circle r="202.8" cy="440" cx="237.2" class="cls-1"></circle>
+  <circle r="202.8" cy="440" cx="642.8" class="cls-1"></circle>
+  <circle r="202.8" cy="296.6" cx="583.4" class="cls-1"></circle>
+  <circle r="202.8" cy="583.4" cx="296.6" class="cls-1"></circle>
+  <circle r="202.8" cy="296.6" cx="296.6" class="cls-1"></circle>
+  <circle r="202.8" cy="583.4" cx="583.4" class="cls-1"></circle>
+</svg>
