@@ -1,0 +1,729 @@
+:root {
+  --green: #4cbb17;
+  --green-dim: rgba(76, 187, 23, 0.15);
+  --black: #000;
+  --white: #fff;
+  --gray-light: #e3e3e5;
+  --gray-mid: #999;
+  --gray-dark: #727272;
+  --font-condensed: "Arial Narrow", Arial, sans-serif;
+}
+.landing-container .button,
+.mandala .button,
+.ff .button {
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 8px !important;
+  border: 1px solid var(--gray-mid);
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-family: var(--font-condensed);
+  font-size: 0.85em;
+  letter-spacing: 0.05em;
+  text-align: center;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+.landing-container .button--primary,
+.mandala .button--primary,
+.ff .button--primary {
+  background-color: var(--black);
+  color: var(--white);
+  border-color: var(--black);
+}
+.landing-container .button--primary:hover,
+.mandala .button--primary:hover,
+.ff .button--primary:hover {
+  background-color: var(--green);
+  border-color: var(--green);
+}
+.landing-container .button--outline,
+.mandala .button--outline,
+.ff .button--outline {
+  background-color: transparent;
+  color: var(--black);
+}
+.landing-container .button--outline:hover,
+.mandala .button--outline:hover,
+.ff .button--outline:hover {
+  background-color: var(--black);
+  color: var(--white);
+}
+.landing-container {
+  background: linear-gradient(0deg, #fff, #dfdfdf);
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.landing-container-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+}
+.landing-container-content p {
+  margin: 1.5rem 0;
+  font-size: 1em;
+  max-width: 420px;
+  line-height: 1.6;
+}
+.landing-logo {
+  max-width: 320px;
+  margin: 0 auto 1rem;
+  display: block;
+}
+.dex-toggle {
+  margin: 1.5rem auto;
+}
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+}
+.toggle-switch {
+  background: #ccc;
+  width: 80px;
+  height: 30px;
+  overflow: hidden;
+  border-radius: 50px;
+  display: inline-flex;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+}
+.toggle-switch:after {
+  content: "";
+  display: block;
+  width: 50%;
+  border-radius: 50px;
+  height: 100%;
+  background-color: var(--green);
+  margin-left: -5px;
+  transition: margin-left 0.15s ease-in-out;
+}
+.toggle.active .toggle-switch:after {
+  margin-left: 37px;
+}
+.toggle-label {
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #333;
+}
+.mandala {
+  background-color: var(--black);
+  min-height: 100vh;
+}
+.mandala-copy--heading {
+  background-color: var(--gray-light);
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  font-size: 1em;
+  text-align: center;
+  padding: 0.75rem 15px;
+}
+.mbg {
+  background: #e3e3e5 no-repeat bottom center
+    url(/sites/cobragolf-com-4c4b1137/pages-ff33-e2156b5d/images/mandala-bg.jpg);
+  background-size: auto 100%;
+  position: relative;
+}
+.mandala-contain {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+}
+.overlay_parent {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.overlay_child1,
+.overlay_child2 {
+  grid-row-start: 1;
+  grid-column-start: 1;
+}
+.mandala-grid-contain {
+  width: 100%;
+  padding-top: 100%;
+  position: relative;
+}
+.mandala-grid-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(15, minmax(10px, 1fr));
+  grid-template-rows: repeat(15, minmax(10px, 1fr));
+  background: center / 87% no-repeat
+    url(/sites/cobragolf-com-4c4b1137/pages-ff33-e2156b5d/images/ff_circles.svg);
+}
+.mandala-grid-container:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: center / 87% no-repeat
+    url(/sites/cobragolf-com-4c4b1137/pages-ff33-e2156b5d/images/ff_circles.svg);
+  opacity: 1;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+.mandala-grid-container.curve-active:before {
+  opacity: 0.15;
+}
+.mandala-grid-container.curve-active {
+  background-image: none;
+}
+.mandala-grid-container.curve-active
+  .grid-item-content.mandala-node:not(.ff-active) {
+  opacity: 0.2;
+}
+#myCanvas {
+  width: 100%;
+}
+.mandala-grid-container .grid-item {
+  position: relative;
+}
+.mandala-grid-container .grid-item:before,
+.mandala-grid-container .grid-item:after {
+  content: "";
+  position: absolute;
+  background-color: unset;
+}
+div.grid-item-content.mandala-node {
+  width: 20px;
+  height: 20px;
+  background-color: gray;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background-color 0.2s,
+    opacity 0.4s;
+  box-shadow: none;
+}
+div.grid-item-content.mandala-node:hover {
+  background-color: var(--green);
+  transform: translate(-50%, -50%) scale(1.5);
+}
+div.mandala-node.ff-active {
+  background-color: var(--green) !important;
+  transform: translate(-50%, -50%) scale(1.5) !important;
+}
+.submit_container {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: 25%;
+  width: 100%;
+  z-index: 2;
+}
+.submit_container .button {
+  background-color: #ffffffe6;
+  color: var(--black);
+  margin: 0 35px;
+}
+.submit_container .button:hover {
+  background-color: var(--green);
+  color: var(--white);
+}
+.ff {
+  background-color: var(--white);
+  min-height: 100vh;
+}
+.ff-cols {
+  display: grid;
+  grid-template-columns: auto minmax(max-content, 750px) auto;
+  background: linear-gradient(0deg, #fff, #dfdfdf);
+}
+.ff-header {
+  display: flex;
+  max-width: 750px;
+  margin: 2rem auto 1rem;
+}
+.ff-header div {
+  width: 100%;
+}
+.ff-header .logo-col {
+  padding-left: 25px;
+}
+.ff-header .hand-col {
+  padding-right: 25px;
+  text-align: right;
+}
+.ff-header img {
+  height: 10px;
+}
+.ff-contain {
+  font-family: var(--font-condensed);
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 0 15px 2rem;
+  display: grid;
+  grid-template-columns: 0.1fr 2.8fr 0.1fr;
+  grid-template-rows: 0.1fr 2.8fr 0.1fr;
+  gap: 0;
+  grid-template-areas: "grid-labels-left grid-labels-top grid-labels-right" "grid-labels-left grid-contain grid-labels-right" "grid-labels-left grid-labels-bottom grid-labels-right";
+}
+.grid-labels-top {
+  grid-area: grid-labels-top;
+  margin: 0 9%;
+}
+.grid-labels-left {
+  grid-area: grid-labels-left;
+}
+.grid-labels-bottom {
+  grid-area: grid-labels-bottom;
+  margin: 0 9%;
+}
+.grid-labels-right {
+  grid-area: grid-labels-right;
+}
+.grid-contain {
+  grid-area: grid-contain;
+}
+.grid-labels {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.75em;
+  white-space: nowrap;
+}
+.grid-label-top-left,
+.grid-label-top-right,
+.grid-label-bottom-left,
+.grid-label-bottom-right {
+  width: 100%;
+  font-size: 0.7em;
+}
+.grid-label-top-left,
+.grid-label-bottom-left {
+  text-align: left;
+}
+.grid-label-top-right,
+.grid-label-bottom-right {
+  text-align: right;
+}
+.grid-label-top-center,
+.grid-label-bottom-center {
+  text-align: center;
+  font-size: 1em;
+}
+.grid-label-top-left,
+.grid-label-top-right {
+  align-self: flex-end;
+}
+.grid-label-bottom-left,
+.grid-label-bottom-right {
+  align-self: flex-start;
+}
+.vert-text {
+  font-size: 1em;
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+}
+.grid-contain {
+  width: 100%;
+  padding-top: 100%;
+  position: relative;
+}
+.grid-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(15, minmax(10px, 1fr));
+  grid-template-rows: repeat(15, minmax(10px, 1fr));
+  background: center / cover no-repeat
+    url(/sites/cobragolf-com-4c4b1137/pages-ff33-e2156b5d/images/ff_arrows.svg);
+}
+.grid-item {
+  position: relative;
+}
+.grid-item-content {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  font-size: 0.75em;
+  background-color: transparent;
+  color: var(--white);
+  text-transform: uppercase;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s;
+  z-index: 1;
+  box-shadow: none;
+}
+.ff .grid-item-content.primary-node,
+.ff .grid-item-content.secondary-node,
+.ff .grid-item-content.tertiary-node {
+  background-color: var(--black);
+  box-shadow: 0 0 10px #0009;
+}
+.grid-container
+  .grid-item-content:not(.primary-node):not(.secondary-node):not(
+    .tertiary-node
+  ) {
+  display: none;
+}
+.mandala-grid-container .grid-item-content:not(.mandala-node) {
+  display: none;
+}
+.grid-item:before,
+.grid-item:after {
+  content: "";
+  position: absolute;
+  background-color: #d3d3d3;
+  display: flex;
+  font-size: 0.4em;
+}
+.grid-item:before {
+  width: 1px;
+  height: 100%;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%);
+}
+.grid-item:after {
+  width: 100%;
+  height: 1px;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.grid-item[data-x="0"]:before {
+  width: 3px;
+}
+.grid-item[data-x="1"]:before,
+.grid-item[data-x="1"] .grid-item-content {
+  left: 40%;
+}
+.grid-item[data-x="2"]:before,
+.grid-item[data-x="2"] .grid-item-content {
+  left: 65%;
+}
+.grid-item[data-x="3"]:before,
+.grid-item[data-x="3"] .grid-item-content {
+  left: 50%;
+}
+.grid-item[data-x="4"]:before,
+.grid-item[data-x="4"] .grid-item-content {
+  left: 75%;
+}
+.grid-item[data-x="5"]:before,
+.grid-item[data-x="5"] .grid-item-content {
+  left: 65%;
+}
+.grid-item[data-x="-1"]:before,
+.grid-item[data-x="-1"] .grid-item-content {
+  left: 65%;
+}
+.grid-item[data-x="-2"]:before,
+.grid-item[data-x="-2"] .grid-item-content {
+  left: 40%;
+}
+.grid-item[data-x="-3"]:before,
+.grid-item[data-x="-3"] .grid-item-content {
+  left: 50%;
+}
+.grid-item[data-x="-4"]:before,
+.grid-item[data-x="-4"] .grid-item-content {
+  left: 30%;
+}
+.grid-item[data-x="-5"]:before,
+.grid-item[data-x="-5"] .grid-item-content {
+  left: 40%;
+}
+.grid-item[data-y="0"]:after {
+  height: 3px;
+}
+.grid-item[data-y="1"]:after,
+.grid-item[data-y="1"] .grid-item-content {
+  top: 65%;
+}
+.grid-item[data-y="2"]:after,
+.grid-item[data-y="2"] .grid-item-content {
+  top: 45%;
+}
+.grid-item[data-y="3"]:after,
+.grid-item[data-y="3"] .grid-item-content {
+  top: 50%;
+}
+.grid-item[data-y="4"]:after,
+.grid-item[data-y="4"] .grid-item-content {
+  top: 25%;
+}
+.grid-item[data-y="5"]:after,
+.grid-item[data-y="5"] .grid-item-content {
+  top: 40%;
+}
+.grid-item[data-y="-1"]:after,
+.grid-item[data-y="-1"] .grid-item-content {
+  top: 40%;
+}
+.grid-item[data-y="-2"]:after,
+.grid-item[data-y="-2"] .grid-item-content {
+  top: 65%;
+}
+.grid-item[data-y="-3"]:after,
+.grid-item[data-y="-3"] .grid-item-content {
+  top: 50%;
+}
+.grid-item[data-y="-4"]:after,
+.grid-item[data-y="-4"] .grid-item-content {
+  top: 75%;
+}
+.grid-item[data-y="-5"]:after,
+.grid-item[data-y="-5"] .grid-item-content {
+  top: 65%;
+}
+.grid-item[data-x="-7"]:after {
+  content: attr(data-loft);
+  width: 100%;
+  height: 0;
+  justify-content: flex-start;
+  align-items: center;
+}
+.grid-item[data-x="7"]:after {
+  content: attr(data-loft);
+  width: 100%;
+  height: 0;
+  justify-content: flex-end;
+  align-items: center;
+}
+.grid-item[data-y="7"]:before {
+  content: attr(data-lie);
+  width: 0;
+  height: 100%;
+  justify-content: center;
+  align-items: flex-start;
+}
+.grid-item[data-y="-7"]:before {
+  content: attr(data-lie);
+  width: 0;
+  height: 100%;
+  justify-content: center;
+  align-items: flex-end;
+}
+.grid-item[data-y="7"]:before,
+.grid-item[data-y="7"]:after,
+.grid-item[data-y="-7"]:before,
+.grid-item[data-y="-7"]:after,
+.grid-item[data-x="7"]:before,
+.grid-item[data-x="7"]:after,
+.grid-item[data-x="-7"]:before,
+.grid-item[data-x="-7"]:after {
+  background-color: transparent;
+}
+.grid-item-content.primary-node {
+  font-size: 1.3em;
+  width: 150%;
+  height: 150%;
+  border-image-slice: 0 0 0 0 fill;
+  border-image-width: 0;
+  border-image-outset: 10px;
+  border-image-repeat: stretch;
+  border-image-source: url(/sites/cobragolf-com-4c4b1137/pages-ff33-e2156b5d/images/primary_node_border_green.png);
+}
+.grid-item-content.secondary-node {
+  border: 1px solid var(--green);
+  width: 125%;
+  height: 125%;
+}
+.grid-item-content.tertiary-node {
+  border: 1px solid #fff;
+  width: 125%;
+  height: 125%;
+}
+.grid-item-content.active-node {
+  transform: translate(-50%, -50%) scale(1.35) !important;
+  background-color: var(--green) !important;
+  color: var(--black);
+  border-color: var(--black) !important;
+  border-width: 2px !important;
+  z-index: 2 !important;
+  font-size: 1.5em;
+}
+.grid-item[data-x="0"][data-y="0"] .grid-item-content {
+  width: 30px;
+  height: 30px;
+}
+.ff-col3 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 0 15px;
+}
+.nodepop-container {
+  font-size: 0.9em;
+  padding: 25px;
+  max-width: 400px;
+  min-width: 325px;
+  margin: 0 auto;
+  background-color: var(--white);
+  color: var(--black);
+  border-radius: 5px;
+}
+.nodepop-recommendation {
+  font-size: 1em;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+}
+#setting-text {
+  color: var(--green);
+  font-size: 3em;
+  text-align: center;
+  display: block;
+}
+.nodepop-details {
+  display: flex;
+  padding: 10px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+.nodepop-details div {
+  width: 100%;
+}
+.np-left {
+  text-align: right;
+  padding-right: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.np-right {
+  padding-left: 10px;
+}
+.nodepop-footer {
+  font-size: 0.9em;
+  text-align: center;
+  margin-top: 3rem;
+  color: #555;
+}
+.nodepop-container span.label {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.ff-actions {
+  text-align: center;
+  width: 100%;
+  padding-top: 1.5rem;
+}
+.ff-actions .button {
+  margin: 0 5px;
+}
+.fitter-hand-toggles {
+  display: none;
+}
+.rhd_lhh_link,
+.shop_ds_cta {
+  text-align: center;
+  width: 100%;
+}
+.shop_ds_cta {
+  padding: 1.5rem 0;
+}
+.shop_ds_cta a,
+.rhd_lhh_link a {
+  color: var(--black);
+  text-decoration: underline;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+@media (max-width: 960px) {
+  .ff-cols {
+    grid-template-columns: 1fr;
+  }
+  .ff-col3 {
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media (min-width: 750px) {
+  .ff-header img {
+    height: 15px;
+  }
+  .ff-header .logo-col {
+    padding-left: 50px;
+  }
+  .ff-header .hand-col {
+    padding-right: 50px;
+  }
+  .grid-label-top-center,
+  .grid-label-bottom-center,
+  .vert-text {
+    font-size: 1.25em;
+  }
+  .grid-label-top-left,
+  .grid-label-top-right,
+  .grid-label-bottom-left,
+  .grid-label-bottom-right {
+    font-size: 1em;
+  }
+  .grid-item:before,
+  .grid-item:after {
+    font-size: 0.8em;
+  }
+  .grid-item-content {
+    font-size: 1.6em;
+    padding-top: 2px;
+  }
+  .grid-item-content.primary-node {
+    border-image-outset: 15px;
+    font-size: 2em;
+  }
+  .grid-item-content.secondary-node {
+    border: 3px solid var(--green);
+  }
+  .grid-item-content.tertiary-node {
+    border: 3px solid #fff;
+  }
+  .nodepop-container {
+    max-width: 500px;
+    font-size: 1em;
+  }
+}
+@media (min-width: 990px) {
+  .grid-label-top-center,
+  .grid-label-bottom-center,
+  .vert-text {
+    font-size: 1.5em;
+  }
+  .grid-item:before,
+  .grid-item:after {
+    font-size: 0.8em;
+  }
+}
+/*# sourceMappingURL=/cdn/shop/t/94/assets/ff33-guide-css.css.map */
